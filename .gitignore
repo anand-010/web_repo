@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Derived from scripts/rooms and the panel source images before dev/build
+/public/assets/installations/

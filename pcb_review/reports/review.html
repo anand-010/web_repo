@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ESP32-S3 navigation PCB — engineering review</title>
+<style>
+body{font:16px/1.6 system-ui,sans-serif;color:#183040;background:#edf2f5;margin:0}main{max-width:1050px;margin:auto;background:white;padding:44px}h1,h2,h3{line-height:1.2}h1{font-size:32px}h2{margin-top:40px}h3{font-size:19px}code{background:#eef3f5;padding:2px 5px;overflow-wrap:anywhere}a{color:#006b90}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border:1px solid #cbd7df;padding:10px;text-align:left;vertical-align:top}.status{padding:18px;background:#fff1dd;border-left:5px solid #c36b00}.fixed{padding:18px;background:#e9f6ed;border-left:5px solid #2c8752}.note{color:#546974}img{max-width:100%;height:auto}.cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}@media(max-width:700px){main{padding:20px}.cols{display:block}table{font-size:12px}}
+</style>
+<main>
+<p class="note">26 November 2026 · KiCad 10.0.8 · Saved-file review</p>
+<h1>ESP32-S3 bike navigation PCB</h1>
+<p class="status"><strong>Completion is blocked by electrical design issues and missing panel/power requirements.</strong> This is an engineering review and one verified copper correction, not a fabrication release. The LCD bus has not been completed. No Gerbers were generated.</p>
+<p>Reviewed the saved main project at <code>/home/anand/Documents/kicad_projects/esp32s3_rgb666/esp32_rgb666</code>. A separate “(Copy)” directory also exists. The main folder was selected provisionally because it has newer files and current lock files. Unsaved editor changes are not included. Source files were preserved; work is under <code>/home/anand/Desktop/website_redisign/pcb_review</code>.</p>
+
+<h2>Verified change</h2>
+<div class="fixed"><strong>C14 / VBAT copper short removed in the working copy.</strong> Three B.Cu track segments previously crossed C14 pad 2 at (50.0000, 87.3875) mm. That pad belongs to <code>Net-(C14-Pad2)</code>, connected to R20. The VBAT branch now detours above C14 while retaining its original endpoints, net and 0.2 mm width. C14’s intended connection to R20 still needs routing.</div>
+<p><a href="../working/esp32_rgb666.kicad_pro">Working KiCad project</a> · <a href="../working/esp32_rgb666.kicad_pcb">Corrected PCB</a> · <a href="c14-routing.patch">Exact PCB diff</a></p>
+<table><tr><th>Check</th><th>Original</th><th>Working copy</th></tr>
+<tr><td>ERC</td><td>92 messages: 10 errors, 82 warnings</td><td>Unchanged schematic</td></tr>
+<tr><td>DRC physical/layout violations</td><td>72</td><td>66</td></tr>
+<tr><td>Shorting-item / associated solder-mask messages</td><td>3 + 3, all at C14</td><td>0 + 0</td></tr>
+<tr><td>Unconnected items</td><td>74</td><td>74</td></tr></table>
+<p>Remaining non-connectivity DRC findings are unchanged: four USB footprint hole-clearance reports, one U3 copper-clearance report, 60 silkscreen reports and one footprint-library mismatch. KiCad may choose different endpoints when reporting an existing unrouted connection; identical connection counts do not mean routing is complete.</p>
+<p><a href="original-erc.rpt">Original ERC</a> · <a href="original-drc.rpt">Original DRC</a> · <a href="working-drc.rpt">Working DRC</a> · <a href="original-netlist.xml">Exported schematic netlist</a></p>
+
+<h2>Electrical issues to correct before routing</h2>
+<table><tr><th>Priority / circuit</th><th>Evidence in this project</th><th>Required correction</th></tr>
+<tr><td><strong>Blocker: 3.3 V regulator</strong><br>U3</td><td>TPS63020DSJR pins 3 (FB), 4 and 5 (VOUT) share <code>Net-(U3-FB)</code>. That net contains no capacitors and no connection to <code>+3.3V</code>.</td><td>Connect VOUT to the supply rail and add the adjustable part’s feedback divider. TI lists 1 MΩ above FB and 180 kΩ below FB for nominal 3.3 V. Add correctly rated local output capacitors; TI’s reference uses 3 × 22 µF. Validate effective capacitance, inductor saturation, input decoupling and the switching-loop layout. The fixed-output TPS63021 has different feedback requirements; do not treat TPS63020 as that device. <a href="https://www.ti.com/lit/ds/symlink/tps63020.pdf">TI datasheet, §§8.2 and 10</a>.</td></tr>
+<tr><td><strong>Blocker: PSRAM conflict</strong><br>U1 / P1</td><td>U1’s MPN field is ESP32-S3-WROOM-1-N16R8. GPIO35 → PCLK, GPIO36 → DE, GPIO37 → VSYNC.</td><td>Reassign all three signals. Those pins are occupied by Octal PSRAM on this module. Every exposed GPIO is already assigned in this schematic, so a full allocation review is needed; shared I²C and an expander for slow controls may help. <a href="https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf">Espressif module datasheet, §3.2</a>.</td></tr>
+<tr><td><strong>Blocker: backlight bypass</strong><br>P1 / R13 / R14 / Q3</td><td>The exported netlist puts P1 pins 2 and 3, both labelled LEDK, on GND along with P1 pin 4. R13.1 and R14.1 also become GND. Q3 therefore cannot control the panel cathode current.</td><td>Separate LEDK from the ground wire and route it through the intended current-control circuit. Select current limiting or a constant-current driver from the panel’s LED voltage/current specifications. The existing two parallel 10 Ω resistors cannot be validated without those specifications.</td></tr>
+<tr><td><strong>High: charger STAT voltage</strong><br>U2.1 → U1.32 / GPIO39</td><td>MCP73831 STAT is tied directly to <code>MCU_CHARGE_STAT</code>, R3 to 3.3 V, and D1/R6 to USB input. U2 is powered from USB VBUS.</td><td>MCP73831 actively drives STAT high at charge completion, with its high level related to VDD; this can exceed the ESP32 domain. Add level translation or redesign around an appropriate open-drain status output. Also check the LED’s USB-side path and MCU-off back-powering. A 3.3 V pull-up alone does not limit an actively driven high output. <a href="https://www.microchip.com/content/dam/mchp/documents/APID/ProductDocuments/DataSheets/MCP73831-Family-Data-Sheet-DS20001984H.pdf">Microchip datasheet, electrical characteristics and Table 5-1</a>.</td></tr>
+<tr><td><strong>High: boot strap loading</strong><br>GPIO0 / R12 / R11 / SW5</td><td>GPIO0 drives LCD_BL through R12 = 1 kΩ into a gate with R11 = 10 kΩ to GND. The button marked BOOT instead connects VBAT to the power-latch circuit.</td><td>The external pulldown can defeat GPIO0’s weak boot pull-up. Move backlight PWM to an appropriate pin and provide a deliberate GPIO0-low programming entry. Rename the power-latch button to match its function. Review GPIO3, GPIO45 and GPIO46 loads during reset too. <a href="https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf">Espressif boot configuration</a>.</td></tr>
+<tr><td><strong>High: missing panel controls</strong><br>P1</td><td>RESET, TP_RESET, TP_SDA, TP_SCL and TP_INT each have only a panel connector pin. P1 pins 7 and 8 are joined by a net called NC; that is an electrical connection, not a no-connect marker.</td><td>Confirm the panel and touch controller pinout. Allocate reset and touch control, assess whether touch can share I²C, and apply actual no-connect markers only where the panel documentation permits it.</td></tr>
+<tr><td><strong>Resolved requirement: USB charging only</strong><br>J2 / U1</td><td>The user confirmed USB-C is charging-only and J4 UART is the programming interface. USB D−/D+ connect only between duplicate J2 contacts. GPIO19/20 drive DB11/DB10.</td><td>Keep GPIO19/20 available to the LCD. Document J2 as charging-only and provide reliable J4 UART programming with a real GPIO0 boot control and reset. The USB data connections are not a blocker for this requirement. <a href="https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf">Espressif pin definitions</a>.</td></tr>
+<tr><td><strong>High: battery measurement switch</strong><br>Q1</td><td>Q1 AO3401A drain pin 3 connects to VBAT; source pin 2 connects to R8 and the ADC divider.</td><td>For a switched divider, this orientation allows the intrinsic diode to feed the divider while the channel is off. Correct source/drain wiring, then recheck off-state current and gate control. This conclusion follows from the netlist and the manufacturer’s device diagram. <a href="https://www.aosmd.com/sites/default/files/res/datasheets/AO3401A.pdf">AO3401A datasheet</a>.</td></tr>
+<tr><td><strong>Requirement: bike power and battery</strong></td><td>The board contains a one-cell charger and VBAT-fed buck-boost. No direct 12 V input conditioning is present.</td><td>Confirm whether input is regulated USB 5 V, a protected one-cell battery, or the motorcycle supply. TPS63020’s operating input is 1.8–5.5 V; this circuit cannot accept bike 12 V directly. R2 = 2 kΩ sets roughly 500 mA charge current; verify cell limits and thermal performance. The system shares the battery node with the charger, so continuous-load charge termination/power-path behavior needs review. <a href="https://www.ti.com/lit/ds/symlink/tps63020.pdf">TI</a> · <a href="https://www.microchip.com/content/dam/mchp/documents/APID/ProductDocuments/DataSheets/MCP73831-Family-Data-Sheet-DS20001984H.pdf">Microchip</a>.</td></tr>
+</table>
+
+<h2>Layout and validation work still required</h2>
+<ul>
+<li><strong>74 unconnected items remain.</strong> The display data and timing signals, many control signals and supply connections still need routing.</li>
+<li><strong>No copper zones are present.</strong> Plan continuous ground return paths, local decoupling and stitching, preserving the module antenna clearance. Verify two-layer feasibility after the GPIO allocation is fixed.</li>
+<li><strong>U3 footprint clearance:</strong> exposed GND pad to L1 switching-node polygon measures 0.160 mm against the configured 0.200 mm rule. Check the manufacturer land pattern and fabricator capability; do not hide this by globally weakening clearance.</li>
+<li><strong>J2 hole clearance:</strong> four reports correspond to overlapping USB pad definitions near two locating holes, each about 0.1944 mm versus a 0.2500 mm rule. Verify the selected connector’s drawing and board-house limits.</li>
+<li><strong>Library and silkscreen:</strong> SW5’s footprint differs from the installed library; verify any deliberate pad changes. Move overlapping references and remove clipped outlines while retaining required assembly information.</li>
+<li><strong>I²C:</strong> no pull-up resistors appear on the board’s I2C0 nets. Establish whether the attached sensor/touch modules supply them, then choose the combined resistance and bus speed.</li>
+<li><strong>Capacitor and inductor BOM:</strong> C10 is labelled 100 µF with a 0603 footprint; confirm an actual part, voltage rating and effective capacitance. L1 has a footprint and value but no verified saturation-current part selection.</li>
+<li><strong>ERC quality:</strong> many imported symbol pins are “Unspecified,” causing noise and hiding meaningful direction/power checks. Correct pin types from datasheets before using ERC as a release gate. Power flags should describe real supply sources, not mask the disconnected regulator output.</li>
+<li><strong>Mechanical fit:</strong> check FPC contact side, pin-1 orientation, flex bend, enclosure/button clearance, connector access and mounting method before fixing the outline and final placement.</li>
+</ul>
+
+<h2>Information required to finish</h2>
+<ol>
+<li>Confirm the main <code>esp32s3_rgb666</code> folder is the current saved design.</li>
+<li>LCD model/datasheet: resolution, interface mode, 40-pin drawing/contact orientation, logic supply, backlight current/voltage, and whether touch is needed.</li>
+<li>Power source, battery chemistry/cell count/capacity/protection, and whether it must operate while charging.</li>
+<li>USB requirement resolved: charging-only, with J4 UART programming.</li>
+</ol>
+<p>Then correct the schematic and pin budget, update the PCB from the netlist, verify footprints, place the converter support parts, route critical power/clock/interface nets, finish routing and ground returns, and rerun ERC/DRC with schematic parity. Bench validation of power-up, programming, PSRAM, LCD timing/backlight and charging is still required after assembly.</p>
+
+<h2>Current board</h2>
+<p class="note">Combined front and back copper with front silkscreen. This is the corrected but unfinished working board; no ratsnest is shown in this plot.</p>
+<img src="working-board.png" alt="Partially routed PCB with the C14 VBAT branch corrected">
+<p><a href="working-board.svg">Vector board plot</a> · <a href="esp32_rgb666.svg">Original schematic plot</a> · <a href="source-manifest.json">Source preservation hashes</a></p>
+</main></html>

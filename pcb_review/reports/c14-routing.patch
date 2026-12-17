@@ -1,0 +1,64 @@
+--- original/esp32_rgb666.kicad_pcb
++++ working/esp32_rgb666.kicad_pcb
+@@ -15985,22 +15985,8 @@
+ 		(net "VBAT")
+ 		(uuid "825f0ecc-361c-435a-a8be-7d055bcd20ad")
+ 	)
+-	(segment
+-		(start 44.6375 87.3875)
+-		(end 50 87.3875)
+-		(width 0.2)
+-		(layer "B.Cu")
+-		(net "VBAT")
+-		(uuid "94a05bca-15c3-4c05-b515-a9f24851f912")
+-	)
+-	(segment
+-		(start 50.0125 87.3875)
+-		(end 52 85.4)
+-		(width 0.2)
+-		(layer "B.Cu")
+-		(net "VBAT")
+-		(uuid "9b617136-4fa3-4005-b8b9-30b6ea411e37")
+-	)
++	
++	
+ 	(segment
+ 		(start 44.25 86.759999)
+ 		(end 44.25 87)
+@@ -16009,14 +15995,7 @@
+ 		(net "VBAT")
+ 		(uuid "c3768877-2b51-4756-a58f-0a36ab9d88f3")
+ 	)
+-	(segment
+-		(start 50 87.3875)
+-		(end 50.0125 87.3875)
+-		(width 0.2)
+-		(layer "B.Cu")
+-		(net "VBAT")
+-		(uuid "c4a90ab2-dd11-47ee-b606-f7b0ff2608d9")
+-	)
++	
+ 	(segment
+ 		(start 53.5 68.1125)
+ 		(end 55.5 68.1125)
+@@ -16970,4 +16949,20 @@
+ 		(uuid "4534b8c0-fcf6-4dd8-8607-0ec366f6f14b")
+ 	)
+ 	(embedded_fonts no)
++
++(segment
++        (start 44.6375 87.3875) (end 45.825 86.2)
++        (width 0.2) (layer "B.Cu") (net "VBAT")
++        (uuid "8b08d2cf-6189-4121-ba56-f21dedacfc39")
++    )
++(segment
++        (start 45.825 86.2) (end 51.2 86.2)
++        (width 0.2) (layer "B.Cu") (net "VBAT")
++        (uuid "84594697-1789-4ccc-be23-9da93aad7903")
++    )
++(segment
++        (start 51.2 86.2) (end 52 85.4)
++        (width 0.2) (layer "B.Cu") (net "VBAT")
++        (uuid "1ef17c61-e927-4136-b034-10a93ba5e720")
++    )
+ )

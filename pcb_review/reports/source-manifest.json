@@ -1,0 +1,22 @@
+{
+  "esp32_rgb666.kicad_pcb": {
+    "review_snapshot_sha256": "c737cadfcd7b91843b7b9a4e5c3902311399f6a371438c9080d61f67abc4c74d",
+    "source_current_sha256": "c737cadfcd7b91843b7b9a4e5c3902311399f6a371438c9080d61f67abc4c74d",
+    "source_matches_snapshot": true
+  },
+  "esp32_rgb666.kicad_prl": {
+    "review_snapshot_sha256": "b83bdf7346ee7d538f1b5eca2650a5086c7fe95c835367f7c788c27ca8c2a957",
+    "source_current_sha256": "29a18b803661c0b65bb1eabff7ea54b6584537b4cef132ccd4a33971630a5be9",
+    "source_matches_snapshot": false
+  },
+  "esp32_rgb666.kicad_pro": {
+    "review_snapshot_sha256": "b6cd5c09d570177fc3266f32267cdb9c987c54669dc1bbba69b1c589488608aa",
+    "source_current_sha256": "b6cd5c09d570177fc3266f32267cdb9c987c54669dc1bbba69b1c589488608aa",
+    "source_matches_snapshot": true
+  },
+  "esp32_rgb666.kicad_sch": {
+    "review_snapshot_sha256": "c2b0d98521c62d79e7de0d9eef8bfb4905ba22e4674b64c7baf649641d3929a1",
+    "source_current_sha256": "c2b0d98521c62d79e7de0d9eef8bfb4905ba22e4674b64c7baf649641d3929a1",
+    "source_matches_snapshot": true
+  }
+}

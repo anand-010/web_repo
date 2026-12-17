@@ -1,0 +1,5 @@
+[
+  { "id": "living", "name": "Living room", "material": "Honed travertine", "left": [195, 298, 685], "right": [567, 299, 685] },
+  { "id": "bedroom", "name": "Bedside", "material": "Smoked walnut", "left": [891, 290, 669], "right": [1278, 286, 669] },
+  { "id": "entry", "name": "Entrance", "material": "Charcoal plaster", "left": [381, 202, 783], "right": [923, 213, 770] }
+]

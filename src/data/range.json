@@ -1,0 +1,442 @@
+[
+  {
+    "slug": "photon",
+    "name": "Photon",
+    "category": "knx-pushbuttons",
+    "description": "Tactile keys in black, grey or champagne, with white and orange backlighting.",
+    "image": "/assets/panels/photon.webp",
+    "specs": {
+      "Line": "D",
+      "Series": "Photon",
+      "Type": "1 / 2 / 3 / 4 / 6 Push Buttons (Changeable backlight: white when on, orange when off)",
+      "Material": "Plastic",
+      "Switch Style": "Tact Switch",
+      "Color": "Black | Gray | Champagne",
+      "Protocol": "KNX",
+      "Size (mm)": "86x86",
+      "Power": "24V DC"
+    },
+    "gallery": [
+      "/assets/img/knx_products_large/d8/nano-banana-2025-09-10T10-00-40.webp",
+      "/assets/img/knx_products_large/d8/20231102081247_1051.webp",
+      "/assets/img/knx_products_large/d8/20231102083417_1892.webp",
+      "/assets/img/knx_products_large/d8/20231102091614_9103.webp"
+    ]
+  },
+  {
+    "slug": "quark",
+    "name": "Quark",
+    "category": "knx-pushbuttons",
+    "description": "Choose up to eight buttons and a brushed or sprayed metal finish. Backlighting changes from orange to white when a light is on.",
+    "image": "/assets/panels/quark.webp",
+    "specs": {
+      "Line": "F",
+      "Series": "Quark",
+      "Type": "1-8 Push Buttons (Changeable backlight: white when on, orange when off)",
+      "Material": "Aluminum & Stainless Steel",
+      "Switch Style": "Tact Switch",
+      "Color": "Spray White (B04) | Spray Grey (G05) | Spray Champagne (J27) | Spray Black (H06) | Brushed Grey (G08) | Brushed Champagne (J10) | Brushed Black (H12)",
+      "Protocol": "KNX",
+      "Size (mm)": "86x86",
+      "Power": "24V DC"
+    },
+    "gallery": [
+      "/assets/img/knx_products_large/rd4/quark_series.webp",
+      "/assets/img/knx_products_large/rd4/20231020092209_1756.jpg",
+      "/assets/img/knx_products_large/rd4/20231020082943_5981.jpg",
+      "/assets/img/knx_products_large/rd4/20231020082949_4688.jpg",
+      "/assets/img/knx_products_large/rd4/20231026083433_7848.jpg",
+      "/assets/img/knx_products_large/rd4/20231020083256_3002.jpg"
+    ]
+  },
+  {
+    "slug": "cubit",
+    "name": "Cubit",
+    "category": "knx-pushbuttons",
+    "description": "Metal pushbuttons with illuminated edges in brushed, sprayed or frosted finishes.",
+    "image": "/assets/panels/cubit.webp",
+    "specs": {
+      "Line": "F",
+      "Series": "Cubit",
+      "Type": "1/2/3/4/6 Push Buttons (Changeable backlight: white when on, orange when off)",
+      "Material": "Aluminum & Stainless Steel",
+      "Switch Style": "Tact Switch",
+      "Color": "Spray White | Spray Black | Spray Grey | Brushed Grey | Brushed Black | Frosted Silver | Frosted Black",
+      "Protocol": "KNX",
+      "Size (mm)": "86x86",
+      "Power": "24V DC"
+    },
+    "gallery": [
+      "/assets/img/knx_products_large/z8/cubit_series.webp",
+      "/assets/img/knx_products_large/z8/20231017075413_4682.jpg",
+      "/assets/img/knx_products_large/z8/20231017075442_0093.jpg",
+      "/assets/img/knx_products_large/z8/20231017075500_9261.jpg"
+    ]
+  },
+  {
+    "slug": "16-channel-actuator",
+    "name": "16-channel actuator",
+    "category": "knx-hardware",
+    "description": "The MX1610 controls lighting, fan coils and curtains from the distribution cabinet.",
+    "image": "/assets/img/knx_products_large/16_channel_actuator/H5d0a71838e964d33b22f6e84e9683efcL.jpg_960x960q80.avif",
+    "specs": {
+      "Bus voltage": "21-30 VDC",
+      "Quiescent Current": "≤ 12mA",
+      "Recharging current": "≤ 20mA",
+      "Static power": "≤ 360mW",
+      "Charging power consumption": "≤ 600mW",
+      "Dimension (Lx W x H)": "218mm x 90mm x 64mm",
+      "Weight (approx.)": "0.74KG",
+      "Shell material": "PA66",
+      "Installation": "35MM DIN Rail",
+      "Working temperature": "-5°C…+45°C",
+      "Stock temperature": "-25°C…+55°C",
+      "Transport temperature": "-25°C…+70°C",
+      "Relative humidity": "max 90%"
+    },
+    "gallery": [
+      "/assets/img/knx_products_large/16_channel_actuator/17316560959000161.jpg",
+      "/assets/img/knx_products_large/16_channel_actuator/17316560976235250.jpg"
+    ],
+    "features": {
+      "Switch Output": [
+        "Independently control 16 loop lamps/loads",
+        "With manual switch control",
+        "With relay magnetic latching function",
+        "With delay on/off function",
+        "It has the function of timing off and cycle switch",
+        "With on-site save and restore functions",
+        "It has the function of status value query and reply",
+        "It has scene combination control and scene learning functions",
+        "With logic operation function",
+        "With interlocking group function and channel lock function",
+        "It has the function of recording the number of relay operations",
+        "It has the function of selecting the relay switch state after bus power failure and voltage recovery",
+        "It has an I/O dry contact input interface, which can input control commands such as switches, curtains, dimming, and scenes, and can directly link fire emergency lighting"
+      ],
+      "FCA Output": [
+        "With 4 independent outputs",
+        "With manual switch control",
+        "With relay magnetic latching function",
+        "With delay on/off function",
+        "Control the 4-control and 2-control fan coil units",
+        "It can output heating and cooling according to automatic or manual control, and has the interlock function of heating and cooling",
+        "According to the automatic or manual control of high, medium and low wind speed, it has the function of wind speed interlocking",
+        "Selection function of relay switching state after bus power failure and voltage recovery",
+        "The local wind speed and valve status can be reported",
+        "It has an I/O dry contact input interface, which can input control commands such as switches, curtains, dimming, and scenes, and can directly link fire emergency lighting"
+      ],
+      "Curtain Output": [
+        "With 16 independent outputs",
+        "With manual switch control",
+        "Scene combination control function can be set",
+        "With on-site save and restore functions",
+        "Status value query and reply function",
+        "The selection function of the relay switch state after the bus voltage is restored",
+        "It is possible to set the time in"
+      ]
+    }
+  },
+  {
+    "slug": "24-channel-actuator",
+    "name": "24-channel actuator",
+    "category": "knx-hardware",
+    "description": "Switch up to 24 lighting circuits independently, with manual override and programmable scenes.",
+    "image": "/assets/img/knx_products_large/24_channel_actuator/16813643334527027.png",
+    "specs": {
+      "Bus voltage": "21-30 VDC, powered by KNX bus",
+      "Main output": "24-loop design, each loop 250VA (50/60Hz), Max 10A (resistive load)",
+      "Quiescent current": "≤12mA",
+      "Charging current": "≤20mA",
+      "Static power consumption": "≤360mW",
+      "Charging power consumption": "≤600mW",
+      "Working temperature": "-5°~+45°C",
+      "Storage temperature": "-25°~+55°C",
+      "Transport temperature": "-25°~+70°C",
+      "Relative humidity": "Max 90%",
+      "Shell material": "PA66",
+      "Dimensions (L x W x H)": "217mm x 90mm x 64mm",
+      "Installation method": "35mm DIN rail installation"
+    },
+    "features": {
+      "Functions": [
+        "Independently control 24 loop lights/loads",
+        "It has a manual key switch; the relay has a magnetic latching function",
+        "Delay on/off function",
+        "Timing off and cycle switch functions",
+        "With on-site save and restore functions",
+        "Status value query and reply function",
+        "Selection function of relay switching state after bus power failure and voltage recovery",
+        "It has scene combination control and scene learning functions",
+        "With logic operation function",
+        "With interlocking group function and channel lock function",
+        "It has the function of recording the number of relay switches",
+        "The 4-way switch execution module has 2-way I/O dry contact input interfaces, which can input control commands such as switches, curtains, dimming, scenes, and fire protection",
+        "I/O cable wiring distance: ≤10m"
+      ]
+    }
+  },
+  {
+    "slug": "ir-emitter",
+    "name": "IR transmitter",
+    "category": "knx-hardware",
+    "description": "Control infrared appliances from a KNX panel. Each of the four channels learns up to 64 commands.",
+    "image": "/assets/img/knx_products/ebcfa0_b54140fe16d14a98bdf53c9025fffadb~mv2_d_2560_1920_s_2.webp",
+    "specs": {
+      "Model": "KNXIR001 / TR110",
+      "Bus current": "≤10mA",
+      "Number of channels": "4 channels with 64 functional codes each"
+    }
+  },
+  {
+    "slug": "pir-motion-sensor",
+    "name": "PIR motion sensor",
+    "category": "knx-hardware",
+    "image": "/assets/panels/sensor.webp",
+    "description": "A compact ceiling sensor that triggers scenes when someone enters the room.",
+    "specs": {
+      "KNX bus current": "≤10 mA",
+      "Dimensions": "60 × 45 mm",
+      "Cutout diameter": "46–52 mm"
+    }
+  },
+  {
+    "slug": "wifi-panel-3.5inch",
+    "name": "3.5″ touch panel",
+    "category": "wireless",
+    "description": "A compact aluminium room controller with Wi-Fi, Bluetooth and infrared control.",
+    "image": "/assets/img/knx_products_large/3.5inch_touch/Ha2695b91153943f49ca006e5e420a94c7.jpg_960x960q80.avif",
+    "specs": {
+      "Model": "CCP-S01-EU",
+      "Brand Name": "MOES",
+      "Type": "Touch Central Control Panel (Aluminum)",
+      "Screen": "3.5-inch Touch",
+      "Network": "Wi-Fi, Bluetooth (Sigmesh, IR)",
+      "Max. Voltage": "100~240VAC, 50/60Hz",
+      "Maximum Total Load": "600W (200W per channel)",
+      "Mechanical Life": "20 years",
+      "Item Weight": "0.200 kg",
+      "Product Dimensions": "10 x 10 x 6 cm"
+    },
+    "gallery": [
+      "/assets/img/knx_products_large/3.5inch_touch/H04cce7a30d9d4c219d58dbd3714d5d6cC.jpg_960x960q80.avif",
+      "/assets/img/knx_products_large/3.5inch_touch/H06335665998b4120b794b6ac7aa47b17e.jpg_960x960q80.avif",
+      "/assets/img/knx_products_large/3.5inch_touch/H1f4cf2b2b5354faaa282fb1232c05151B.jpg_960x960q80.avif",
+      "/assets/img/knx_products_large/3.5inch_touch/H3dd564411c7349bebd496b03e280d116A.jpg_960x960q80.avif",
+      "/assets/img/knx_products_large/3.5inch_touch/H45d36a1db732431eb035114a6e7a9150y.jpg_960x960q80.avif"
+    ],
+    "features": {
+      "Key Features": [
+        "Wall Mounted & Quick Installation for standard 3.5 inch boxes",
+        "3.5 Inch High Resolution LCD Touchscreen",
+        "Advanced Voice Control & physical app operations",
+        "Tuya Smart Home Hub Integration"
+      ]
+    }
+  },
+  {
+    "slug": "wifi-panel-4inch",
+    "name": "4″ touch panel",
+    "category": "wireless",
+    "description": "A wall-mounted Tuya controller for lighting, smart devices and voice commands.",
+    "image": "/assets/img/knx_products_large/3.5inch/Hc018c9674aa840e6bc141fc54909ba399.jpg_960x960q80.avif",
+    "specs": {
+      "Model": "QD Smart-CCP-TY-EU-LN",
+      "Brand Name": "QD Smart",
+      "Type": "Touch Panel (Material: ABS)",
+      "Screen": "4-inch LCD",
+      "Rated Voltage": "100-240V 50/60Hz",
+      "Power": "10A",
+      "Item Weight": "0.25kg",
+      "Product Dimensions": "11 x 11 x 8 cm",
+      "Warranty": "2 years (CE Certified)"
+    },
+    "gallery": [
+      "/assets/img/knx_products_large/3.5inch/H5b332e16b5244b8790bf6c6025689ca07.jpg_960x960q80.avif",
+      "/assets/img/knx_products_large/3.5inch/H6fce7c498cd7422796a2121e60fb1f91m.jpg_960x960q80.avif",
+      "/assets/img/knx_products_large/3.5inch/Ha727e04b3e8643f6a63c8564a1b7feb8b.jpg_960x960q80.avif",
+      "/assets/img/knx_products_large/3.5inch/Hf7ae3886697d4d53a7a909500b9a814fQ.jpg_960x960q80.avif",
+      "/assets/img/knx_products_large/3.5inch/H48e233bce6124a76bed78a8cc4bd23e3C.jpg"
+    ],
+    "features": {
+      "Key Features": [
+        "Wall Mounted & Quick Installation for standard 4 inch boxes",
+        "4 Inch High Resolution LCD Touchscreen",
+        "Advanced Voice Control & physical app operations",
+        "Tuya Smart Home Hub Integration"
+      ]
+    }
+  },
+  {
+    "slug": "wifi-panel",
+    "name": "8″ touch panel",
+    "category": "wireless",
+    "description": "Control devices and room scenes from one 8-inch display.",
+    "image": "/assets/img/61B9FS8ibFL.webp",
+    "specs": {
+      "Model": "Vvikizyh7gnt3dxpi",
+      "Manufacturer": "Vvikizy",
+      "Screen": "8-inch (1280x800 resolution)",
+      "Performance": "2GB RAM, 16GB ROM",
+      "Color": "#611",
+      "Power & Batteries": "Batteries Not Required. External Power.",
+      "Item Weight": "2.02 pounds",
+      "Product Dimensions": "11.02 x 7.08 x 2.75 inches"
+    },
+    "gallery": [
+      "/assets/img/61Gl5Yl52ML.webp",
+      "/assets/img/61LIUR2FXyL.webp",
+      "/assets/img/61Q8jj-VyKL.webp",
+      "/assets/img/61QvxB+TrnL.webp",
+      "/assets/img/71nLt-zZirL.webp"
+    ],
+    "features": {
+      "Key Features": [
+        "Wall Mounted & Quick Installation for standard 8 inch boxes",
+        "Sound & Media Playback via dual 2W speakers",
+        "8 Inch High Resolution Touchscreen (1280x800)",
+        "Advanced Voice Control & physical app operations",
+        "Tuya Smart Home Hub Integration"
+      ]
+    }
+  },
+  {
+    "slug": "wifi-panel-10inch",
+    "name": "10″ touch panel",
+    "category": "wireless",
+    "description": "A full HD central control panel for Wi-Fi, Bluetooth and Zigbee devices.",
+    "image": "/assets/img/knx_products_large/10inch_touch/Hce530fc3ae104580bd4f1744478bfc93G.jpg_960x960q80.avif",
+    "specs": {
+      "Product Name": "Tuya Central Control Panel",
+      "Brand Name": "MOES",
+      "Control Method": "App, Touch, Voice Assistant",
+      "Screen": "10.1-inch FHD Touch (1920x1200)",
+      "Operation System": "Tuya",
+      "Network / Wireless Protocol": "Wi-Fi, Bluetooth, Zigbee",
+      "Power": "100-240VAC, 50/60Hz",
+      "Camera": "< 3MP",
+      "Operating Environment": "0-40℃ (5%-90%RH non-condensing)",
+      "App": "Tuya Smartlife"
+    },
+    "gallery": [
+      "/assets/img/knx_products_large/10inch_touch/H1966c272fc6d4aeb80e881665033ccach.png_960x960q80.avif",
+      "/assets/img/knx_products_large/10inch_touch/H28b1c4ce007e4d49b83cb70fc3e2a724N.jpg_960x960q80.avif",
+      "/assets/img/knx_products_large/10inch_touch/H7688d9e104204afe94abda4a5642d248v.png_960x960q80.avif",
+      "/assets/img/knx_products_large/10inch_touch/Ha478a52141244db5b3cb59dd926fc795y.jpg_960x960q80.avif"
+    ],
+    "features": {
+      "Key Features": [
+        "Wall Mounted & Quick Installation for standard 10 inch boxes",
+        "10.1 Inch High Resolution FHD Touchscreen (1920x1200)",
+        "Built in Zigbee+Bluetooth Gateway",
+        "Advanced Voice Control & physical app operations",
+        "Tuya Smart Home Hub Integration"
+      ]
+    }
+  },
+  {
+    "slug": "m8-pro",
+    "name": "M8 Pro",
+    "category": "wireless",
+    "description": "A wall control for Tuya and Smart Life systems with Zigbee and Wi-Fi connectivity.",
+    "image": "/assets/img/knx_products_large/m8pro/H01f51daa42704f528a6763fa8286bc89V.png_960x960q80.avif",
+    "specs": {
+      "Max. Voltage": "240 V",
+      "Max. Current": "10A",
+      "IP Level": "IP11",
+      "Switch Type": "4-Way",
+      "Network": "Zigbee, WiFi",
+      "USB A Output Ports": "0, 1 Port, 2 Ports",
+      "Material": "Plastic, Metal",
+      "Mechanical Life": "40,000 times",
+      "Style": "Modern",
+      "Feature": "Touch Panel",
+      "App Support": "Tuya, Smart Life"
+    },
+    "gallery": [
+      "/assets/img/knx_products_large/m8pro/H503f8fc5cf4146b187d0bc1dc34f27123.jpg_960x960q80.avif",
+      "/assets/img/knx_products_large/m8pro/H66be92eaf535462197ac843644b4140c1.jpg_960x960q80.avif",
+      "/assets/img/knx_products_large/m8pro/H6ec35a0585534c57a942944d02c55ddeV.jpg_960x960q80.avif",
+      "/assets/img/knx_products_large/m8pro/Hee625e9abbe14a758b03f9241cd4b8fem.jpg_960x960q80.avif"
+    ],
+    "features": {
+      "Key Features": [
+        "Tuya & Smart Life App Compatible",
+        "Zigbee & WiFi Dual Networking",
+        "Touch Panel Interface",
+        "40,000 Times Mechanical Life"
+      ]
+    }
+  },
+  {
+    "slug": "4-gang-switch",
+    "name": "4-gang smart switch",
+    "category": "wireless",
+    "description": "Control four lighting circuits through a concealed Wi-Fi and Bluetooth module.",
+    "image": "/assets/img/knx_products_large/4gangwifi/H5e84849a280144d29ec9aa6d9b208dbbJ.jpg_960x960q80.avif",
+    "specs": {
+      "Max. Voltage": "90-250V AC 50/60Hz",
+      "Max. Current": "10A",
+      "IP Level": "IP53",
+      "Switch Type": "Single Pole",
+      "Number of Switches": "4",
+      "AC Outlets Quantity": "4 Outlets",
+      "Network": "BLE, WiFi",
+      "Material": "ABS",
+      "Mechanical Life": "500,000 times",
+      "Style": "Minimalist, Industrial",
+      "Color": "White",
+      "Control Method": "Smartphone Control + Voice Control"
+    },
+    "gallery": [
+      "/assets/img/knx_products_large/4gangwifi/H7bfc29c599894249a8f0aeaefbd58ac9P.jpg_960x960q80.avif",
+      "/assets/img/knx_products_large/4gangwifi/Hc59a804c5c094a0fb39bef6da7b20dd6u.jpg_960x960q80.avif",
+      "/assets/img/knx_products_large/4gangwifi/Hdb5b41f11a0045998ad5bc8873d0f37de.jpg_960x960q80.avif"
+    ],
+    "features": {
+      "Key Features": [
+        "Smart Life & Tuya App Compatible",
+        "BLE & WiFi Dual Networking",
+        "Smartphone & Voice Control",
+        "500,000 Times Mechanical Life"
+      ]
+    }
+  },
+  {
+    "slug": "4-touch-wifi-switch",
+    "name": "4-touch Wi-Fi switch",
+    "category": "wireless",
+    "description": "A tempered glass wall switch for wireless lighting control.",
+    "image": "/assets/img/knx_products_large/4touchwifi/Hc3fda035634b43c7bf09b50e204ce6310.jpg_960x960q80.avif",
+    "specs": {
+      "Product Name": "Touch Switch",
+      "Model Number": "S1-401",
+      "Brand Name": "Bingoelec",
+      "Voltage": "110-250V 50-60HZ",
+      "Max. Voltage": "220V-250V",
+      "Max. Current": "10A",
+      "Watts": "500W/gang",
+      "Gang": "Confirm the key configuration before ordering",
+      "Network": "Other",
+      "Material": "Tempered Glass Panel",
+      "Type": "EU Standard",
+      "Size": "86*86mm",
+      "Mechanical Life": "500,000 times",
+      "Certificate": "CE RoHS",
+      "Place of Origin": "ZHE"
+    },
+    "gallery": [
+      "/assets/img/knx_products_large/4touchwifi/Hbf761d5f7f404fae814f8063a0c5bc795.jpg_960x960q80.avif",
+      "/assets/img/knx_products_large/4touchwifi/Hbfefd41745214334910a2fd73846e7127.jpg_960x960q80.avif",
+      "/assets/img/knx_products_large/4touchwifi/Hf68c12ec947d4ce8ae8c69103ac108d9G.jpg_960x960q80.avif"
+    ],
+    "features": {
+      "Key Features": [
+        "Tempered Glass Panel",
+        "500,000 Times Mechanical Life",
+        "CE RoHS Certified",
+        "EU Standard Design"
+      ]
+    }
+  }
+]

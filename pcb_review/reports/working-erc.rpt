@@ -1,0 +1,394 @@
+ERC report (2026-11-26T21:17:12, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(29.21 mm, 80.01 mm): Symbol #PWR02 Pin 1 [Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(124.46 mm, 50.80 mm): Symbol #PWR01 Pin 1 [Power input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(137.16 mm, 175.26 mm): Symbol Q2 Pin 1 [G, Input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(158.75 mm, 146.05 mm): Symbol #PWR018 Pin 1 [Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(203.20 mm, 62.23 mm): Symbol J2 Pin SH [SHIELD, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(226.06 mm, 52.07 mm): Symbol J2 Pin A8 [SBU1, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(226.06 mm, 54.61 mm): Symbol J2 Pin B8 [SBU2, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(262.89 mm, 142.24 mm): Symbol J1 Pin 1 [Pin_1, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(264.16 mm, 12.70 mm): Symbol P1 Pin 41 [41, Unspecified, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(264.16 mm, 121.92 mm): Symbol P1 Pin 42 [42, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(52.07 mm, 85.09 mm): Symbol U1 Pin 1 [GND, Unspecified, Line]
+    @(29.21 mm, 102.87 mm): Symbol C4 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(52.07 mm, 87.63 mm): Symbol U1 Pin 2 [3V3, Unspecified, Line]
+    @(29.21 mm, 83.82 mm): Symbol R1 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(52.07 mm, 90.17 mm): Symbol U1 Pin 3 [EN, Unspecified, Line]
+    @(29.21 mm, 91.44 mm): Symbol R1 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(52.07 mm, 92.71 mm): Symbol U1 Pin 4 [IO4, Unspecified, Line]
+    @(78.74 mm, 33.02 mm): Symbol C6 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(52.07 mm, 95.25 mm): Symbol U1 Pin 5 [IO5, Unspecified, Line]
+    @(124.46 mm, 33.02 mm): Symbol C7 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Input are connected
+    ; warning
+    @(52.07 mm, 97.79 mm): Symbol U1 Pin 6 [IO6, Unspecified, Line]
+    @(137.16 mm, 175.26 mm): Symbol Q2 Pin 1 [G, Input, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(52.07 mm, 100.33 mm): Symbol U1 Pin 7 [IO7, Unspecified, Line]
+    @(185.42 mm, 156.21 mm): Symbol D3 Pin 2 [A, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(95.25 mm, 81.28 mm): Symbol U1 Pin 41 [GND, Unspecified, Line]
+    @(107.95 mm, 95.25 mm): Symbol C9 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(95.25 mm, 85.09 mm): Symbol U1 Pin 40 [GND, Unspecified, Line]
+    @(95.25 mm, 81.28 mm): Symbol U1 Pin 41 [GND, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(95.25 mm, 87.63 mm): Symbol U1 Pin 39 [IO1, Unspecified, Line]
+    @(158.75 mm, 175.26 mm): Symbol R8 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(95.25 mm, 90.17 mm): Symbol U1 Pin 38 [IO2, Unspecified, Line]
+    @(262.89 mm, 160.02 mm): Symbol J1 Pin 8 [Pin_8, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(95.25 mm, 92.71 mm): Symbol U1 Pin 37 [TXD0, Unspecified, Line]
+    @(85.09 mm, 182.88 mm): Symbol J4 Pin 2 [Pin_2, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(95.25 mm, 95.25 mm): Symbol U1 Pin 36 [RXD0, Unspecified, Line]
+    @(85.09 mm, 185.42 mm): Symbol J4 Pin 3 [Pin_3, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(95.25 mm, 97.79 mm): Symbol U1 Pin 35 [IO42, Unspecified, Line]
+    @(85.09 mm, 158.75 mm): Symbol J5 Pin 2 [Pin_2, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(95.25 mm, 100.33 mm): Symbol U1 Pin 34 [IO41, Unspecified, Line]
+    @(85.09 mm, 161.29 mm): Symbol J5 Pin 3 [Pin_3, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(95.25 mm, 102.87 mm): Symbol U1 Pin 33 [IO40, Unspecified, Line]
+    @(213.36 mm, 135.89 mm): Symbol R19 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(95.25 mm, 105.41 mm): Symbol U1 Pin 32 [IO39, Unspecified, Line]
+    @(182.88 mm, 93.98 mm): Symbol D1 Pin 1 [K, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(95.25 mm, 118.11 mm): Symbol U1 Pin 27 [IO0, Unspecified, Line]
+    @(25.40 mm, 173.99 mm): Symbol R12 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(120.65 mm, 80.01 mm): Symbol U3 Pin 1 [VINA, Unspecified, Line]
+    @(129.54 mm, 68.58 mm): Symbol R10 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(120.65 mm, 82.55 mm): Symbol U3 Pin 2 [GND, Unspecified, Line]
+    @(107.95 mm, 95.25 mm): Symbol C9 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(120.65 mm, 85.09 mm): Symbol U3 Pin 3 [FB, Unspecified, Line]
+    @(315.00 mm, 68.97 mm): Symbol R23 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(120.65 mm, 87.63 mm): Symbol U3 Pin 4 [VOUT, Unspecified, Line]
+    @(120.65 mm, 90.17 mm): Symbol U3 Pin 5 [VOUT, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(120.65 mm, 90.17 mm): Symbol U3 Pin 5 [VOUT, Unspecified, Line]
+    @(138.43 mm, 24.13 mm): Symbol R15 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(120.65 mm, 92.71 mm): Symbol U3 Pin 6 [L2, Unspecified, Line]
+    @(120.65 mm, 95.25 mm): Symbol U3 Pin 7 [L2, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(120.65 mm, 95.25 mm): Symbol U3 Pin 7 [L2, Unspecified, Line]
+    @(132.08 mm, 110.49 mm): Symbol L1 Pin 1 [1, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(135.89 mm, 102.87 mm): Symbol U3 Pin 15 [PGND, Unspecified, Line]
+    @(144.78 mm, 104.14 mm): Symbol #PWR028 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(151.13 mm, 80.01 mm): Symbol U3 Pin 14 [PG, Unspecified, Line]
+    @(151.13 mm, 80.01 mm): Symbol TP1 Pin 1 [1, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(151.13 mm, 82.55 mm): Symbol U3 Pin 13 [PS/SYNC, Unspecified, Line]
+    @(158.75 mm, 99.06 mm): Symbol #PWR027 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(151.13 mm, 85.09 mm): Symbol U3 Pin 12 [EN, Unspecified, Line]
+    @(212.09 mm, 149.86 mm): Symbol R16 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(151.13 mm, 87.63 mm): Symbol U3 Pin 11 [VIN, Unspecified, Line]
+    @(166.37 mm, 91.44 mm): Symbol C8 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(151.13 mm, 90.17 mm): Symbol U3 Pin 10 [VIN, Unspecified, Line]
+    @(151.13 mm, 87.63 mm): Symbol U3 Pin 11 [VIN, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(151.13 mm, 92.71 mm): Symbol U3 Pin 9 [L1, Unspecified, Line]
+    @(139.70 mm, 110.49 mm): Symbol L1 Pin 2 [2, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(151.13 mm, 95.25 mm): Symbol U3 Pin 8 [L1, Unspecified, Line]
+    @(151.13 mm, 92.71 mm): Symbol U3 Pin 9 [L1, Unspecified, Line]
+[same_local_global_label]: Local and global labels have same name
+    ; warning
+    @(166.37 mm, 67.31 mm): Symbol #PWR023 Pin 1 [Power input, Line]
+    @(385.00 mm, 56.19 mm): Label 'VBAT'
+[same_local_global_label]: Local and global labels have same name
+    ; warning
+    @(194.31 mm, 86.36 mm): Symbol #PWR010 Pin 1 [Power input, Line]
+    @(315.00 mm, 51.19 mm): Label '+3.3V'
+[same_local_global_label]: Local and global labels have same name
+    ; warning
+    @(200.66 mm, 114.30 mm): Symbol #PWR09 Pin 1 [Power input, Line]
+    @(315.00 mm, 76.59 mm): Label 'GND'
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(204.47 mm, 97.79 mm): Symbol U2 Pin 1 [STAT, Unspecified, Line]
+    @(194.31 mm, 93.98 mm): Symbol R3 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(204.47 mm, 100.33 mm): Symbol U2 Pin 2 [VSS, Unspecified, Line]
+    @(200.66 mm, 113.03 mm): Symbol C3 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(204.47 mm, 102.87 mm): Symbol U2 Pin 3 [VBAT, Unspecified, Line]
+    @(200.66 mm, 105.41 mm): Symbol C3 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(227.33 mm, 97.79 mm): Symbol U2 Pin 5 [PROG, Unspecified, Line]
+    @(248.92 mm, 104.14 mm): Symbol R2 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(227.33 mm, 102.87 mm): Symbol U2 Pin 4 [VDD, Unspecified, Line]
+    @(236.22 mm, 104.14 mm): Symbol C1 Pin 2 [Passive, Line]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(262.89 mm, 154.94 mm): Label 'INTA'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(262.89 mm, 157.48 mm): Label 'INTB'
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(271.78 mm, 17.78 mm): Symbol P1 Pin 40 [40, Unspecified, Line]
+    @(279.40 mm, 48.26 mm): Symbol #PWR045 Pin 1 [Power input, Line]
+[multiple_net_names]: Both +3.3V and TP_VCI are attached to the same items; +3.3V will be used in the netlist
+    ; warning
+    @(29.21 mm, 80.01 mm): Symbol #PWR02 Pin 1 [Power input, Line]
+    @(271.78 mm, 20.32 mm): Label 'TP_VCI'
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(271.78 mm, 20.32 mm): Symbol P1 Pin 39 [39, Unspecified, Line]
+    @(315.00 mm, 51.19 mm): Symbol R22 Pin 1 [Passive, Line]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(271.78 mm, 22.86 mm): Label 'TP_RESET'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(271.78 mm, 25.40 mm): Label 'TP_SCL'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(271.78 mm, 27.94 mm): Label 'TP_SDA'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(271.78 mm, 30.48 mm): Label 'TP_INT'
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(271.78 mm, 33.02 mm): Symbol P1 Pin 34 [34, Unspecified, Line]
+    @(271.78 mm, 17.78 mm): Symbol P1 Pin 40 [40, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(271.78 mm, 35.56 mm): Symbol P1 Pin 33 [33, Unspecified, Line]
+    @(52.07 mm, 102.87 mm): Symbol U1 Pin 8 [IO15, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(271.78 mm, 38.10 mm): Symbol P1 Pin 32 [32, Unspecified, Line]
+    @(52.07 mm, 105.41 mm): Symbol U1 Pin 9 [IO16, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(271.78 mm, 40.64 mm): Symbol P1 Pin 31 [31, Unspecified, Line]
+    @(52.07 mm, 107.95 mm): Symbol U1 Pin 10 [IO17, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(271.78 mm, 43.18 mm): Symbol P1 Pin 30 [30, Unspecified, Line]
+    @(52.07 mm, 110.49 mm): Symbol U1 Pin 11 [IO18, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(271.78 mm, 45.72 mm): Symbol P1 Pin 29 [29, Unspecified, Line]
+    @(52.07 mm, 113.03 mm): Symbol U1 Pin 12 [IO8, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(271.78 mm, 48.26 mm): Symbol P1 Pin 28 [28, Unspecified, Line]
+    @(279.40 mm, 48.26 mm): Symbol #PWR045 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(271.78 mm, 50.80 mm): Symbol P1 Pin 27 [27, Unspecified, Line]
+    @(52.07 mm, 115.57 mm): Symbol U1 Pin 13 [IO19, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(271.78 mm, 53.34 mm): Symbol P1 Pin 26 [26, Unspecified, Line]
+    @(52.07 mm, 118.11 mm): Symbol U1 Pin 14 [IO20, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(271.78 mm, 55.88 mm): Symbol P1 Pin 25 [25, Unspecified, Line]
+    @(60.96 mm, 132.08 mm): Symbol U1 Pin 15 [IO3, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(271.78 mm, 58.42 mm): Symbol P1 Pin 24 [24, Unspecified, Line]
+    @(63.50 mm, 132.08 mm): Symbol U1 Pin 16 [IO46, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(271.78 mm, 60.96 mm): Symbol P1 Pin 23 [23, Unspecified, Line]
+    @(66.04 mm, 132.08 mm): Symbol U1 Pin 17 [IO9, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(271.78 mm, 63.50 mm): Symbol P1 Pin 22 [22, Unspecified, Line]
+    @(68.58 mm, 132.08 mm): Symbol U1 Pin 18 [IO10, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(271.78 mm, 66.04 mm): Symbol P1 Pin 21 [21, Unspecified, Line]
+    @(71.12 mm, 132.08 mm): Symbol U1 Pin 19 [IO11, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(271.78 mm, 68.58 mm): Symbol P1 Pin 20 [20, Unspecified, Line]
+    @(73.66 mm, 132.08 mm): Symbol U1 Pin 20 [IO12, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(271.78 mm, 71.12 mm): Symbol P1 Pin 19 [19, Unspecified, Line]
+    @(76.20 mm, 132.08 mm): Symbol U1 Pin 21 [IO13, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(271.78 mm, 73.66 mm): Symbol P1 Pin 18 [18, Unspecified, Line]
+    @(78.74 mm, 132.08 mm): Symbol U1 Pin 22 [IO14, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(271.78 mm, 76.20 mm): Symbol P1 Pin 17 [17, Unspecified, Line]
+    @(81.28 mm, 132.08 mm): Symbol U1 Pin 23 [IO21, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(271.78 mm, 78.74 mm): Symbol P1 Pin 16 [16, Unspecified, Line]
+    @(278.13 mm, 78.74 mm): Symbol #PWR044 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(271.78 mm, 81.28 mm): Symbol P1 Pin 15 [15, Unspecified, Line]
+    @(95.25 mm, 107.95 mm): Symbol U1 Pin 31 [IO38, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(271.78 mm, 83.82 mm): Symbol P1 Pin 14 [14, Unspecified, Line]
+    @(95.25 mm, 110.49 mm): Symbol U1 Pin 30 [IO37, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(271.78 mm, 86.36 mm): Symbol P1 Pin 13 [13, Unspecified, Line]
+    @(95.25 mm, 113.03 mm): Symbol U1 Pin 29 [IO36, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(271.78 mm, 88.90 mm): Symbol P1 Pin 12 [12, Unspecified, Line]
+    @(95.25 mm, 115.57 mm): Symbol U1 Pin 28 [IO35, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(271.78 mm, 91.44 mm): Symbol P1 Pin 11 [11, Unspecified, Line]
+    @(83.82 mm, 132.08 mm): Symbol U1 Pin 24 [IO47, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(271.78 mm, 93.98 mm): Symbol P1 Pin 10 [10, Unspecified, Line]
+    @(88.90 mm, 132.08 mm): Symbol U1 Pin 26 [IO45, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(271.78 mm, 96.52 mm): Symbol P1 Pin 9 [9, Unspecified, Line]
+    @(86.36 mm, 132.08 mm): Symbol U1 Pin 25 [IO48, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(271.78 mm, 101.60 mm): Symbol P1 Pin 7 [7, Unspecified, Line]
+    @(271.78 mm, 99.06 mm): Symbol P1 Pin 8 [8, Unspecified, Line]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(271.78 mm, 104.14 mm): Label 'RESET'
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(271.78 mm, 106.68 mm): Symbol P1 Pin 5 [5, Unspecified, Line]
+    @(280.67 mm, 111.76 mm): Symbol #PWR030 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(271.78 mm, 109.22 mm): Symbol P1 Pin 4 [4, Unspecified, Line]
+    @(280.67 mm, 121.92 mm): Symbol C10 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(271.78 mm, 111.76 mm): Symbol P1 Pin 3 [3, Unspecified, Line]
+    @(48.26 mm, 158.75 mm): Symbol R13 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(271.78 mm, 114.30 mm): Symbol P1 Pin 2 [2, Unspecified, Line]
+    @(271.78 mm, 111.76 mm): Symbol P1 Pin 3 [3, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(271.78 mm, 116.84 mm): Symbol P1 Pin 1 [1, Unspecified, Line]
+    @(280.67 mm, 114.30 mm): Symbol C10 Pin 2 [Passive, Line]
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(276.86 mm, 121.92 mm): Horizontal Wire, length 3.81 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(315.00 mm, 51.19 mm): Symbol R22 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(315.00 mm, 58.81 mm): Vertical Wire, length 4.69 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(315.00 mm, 63.50 mm): Vertical Wire, length 5.47 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(315.00 mm, 68.97 mm): Symbol R23 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(340.00 mm, 56.19 mm): Symbol C15 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(355.00 mm, 56.19 mm): Symbol C16 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(370.00 mm, 56.19 mm): Symbol C17 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(385.00 mm, 56.19 mm): Symbol C18 Pin 1 [Passive, Line]
+
+ ** ERC messages: 102  Errors 10  Warnings 92
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
